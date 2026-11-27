@@ -1,6 +1,7 @@
 # Valx AI
 
-Lightweight local AI writing assistant for Windows. Runs offline with an inline overlay for proofreading, rewriting, and tone checks.
+"Siri AI Rewrite for Windows" - Lightweight local AI system-wide writing assistant. 
+Runs offline with an inline overlay for proofreading, rewriting, and tone checks.
 
 ## Installation
 

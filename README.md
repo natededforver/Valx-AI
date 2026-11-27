@@ -4,11 +4,11 @@
 
 <p align="center">
   <a href="https://github.com/natededforver/Valx-AI/releases/latest">
-    <img src="https://img.shields.io/github/v/release/natededforver/Valx-AI?style=for-the-badge&color=38bdf8&label=Download" alt="Latest Release" />
+    <img src="https://img.shields.io/github/v/release/natededforver/Valx-AI?style=for-the-badge&color=e4e4e7&labelColor=141416&label=Download" alt="Latest Release" />
   </a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D4?style=for-the-badge&logo=windows" alt="Windows 10/11" />
-  <img src="https://img.shields.io/badge/Built%20with-Rust%20%2B%20Direct2D-f97316?style=for-the-badge&logo=rust" alt="Built with Rust" />
-  <img src="https://img.shields.io/badge/Privacy-Zero%20Data%20Retention-22c55e?style=for-the-badge" alt="Zero Data Retention" />
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-27272a?style=for-the-badge&labelColor=141416" alt="Windows 10/11" />
+  <img src="https://img.shields.io/badge/Built%20with-Rust%20%2B%20Direct2D-27272a?style=for-the-badge&labelColor=141416" alt="Built with Rust" />
+  <img src="https://img.shields.io/badge/Privacy-Zero%20Data%20Retention-27272a?style=for-the-badge&labelColor=141416" alt="Zero Data Retention" />
 </p>
 
 <h3 align="center">

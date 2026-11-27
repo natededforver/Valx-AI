@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Valx AI — System-wide AI Writing Assistant for Windows" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
+    <img src="assets/banner.png" alt="Valx AI — System-wide AI Writing Assistant for Windows" width="100%" />
+  </picture>
 </p>
 
 <p align="center">

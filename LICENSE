@@ -1,0 +1,39 @@
+Valx AI Proprietary License
+
+Copyright (c) 2026 natededforver (mfc3wnkdo@mozmail.com). All rights reserved.
+
+1. Grant of Personal, Non-Commercial License
+   Subject to the terms of this License, individuals are granted a free,
+   non-exclusive, non-transferable, revocable license to download, install,
+   and run the compiled Valx AI software solely for personal, non-commercial use.
+
+2. Commercial Use Requires a Paid License
+   Any commercial use — including use by companies, organizations, teams,
+   freelancers, or individuals in connection with any business, commercial
+   activity, or revenue-generating work — is strictly prohibited without first
+   purchasing a commercial license from the copyright holder.
+   To purchase a commercial license, contact: mfc3wnkdo@mozmail.com
+
+3. Restrictions on Modification and Redistribution
+   You may NOT:
+   (a) modify, adapt, translate, or create derivative works based on the software
+       or its source code;
+   (b) reverse engineer, decompile, disassemble, or attempt to derive the source
+       code of the software, except to the extent expressly permitted by
+       applicable law;
+   (c) redistribute, sell, rent, lease, sublicense, or host the software for
+       third parties without prior written permission from the copyright holder.
+
+4. Third-Party Components
+   The portable distribution bundles third-party components, including the
+   llama.cpp inference server (MIT License; see engine/LICENSE-LLVM-OpenMP and
+   upstream llama.cpp notices) and model weights such as Qwen3.5-0.8B GGUF
+   (subject to their respective upstream model licenses).
+
+5. Disclaimer of Warranty and Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.

@@ -1,7 +1,14 @@
 # Valx AI
 
-"Siri AI Rewrite for Windows" - Lightweight local AI system-wide writing assistant. 
-Runs offline with an inline overlay for proofreading, rewriting, and tone checks.
+"Siri AI Rewrite for Windows" - Lightweight AI system-wide writing assistant.  
+Runs out of the box using the **`Valx - Writing Daemon`** cloud model for proofreading, rewriting, and tone checks, with optional offline `llama.cpp` local model support.
+
+## Highlights
+
+- **Default cloud engine:** Powered by the **`Valx - Writing Daemon`** cloud model — zero local model weights bundled and no local inference process running by default.
+- **Optional local models (`llama.cpp`):** Turned off completely in default settings. Enable **Settings → Enable Local Models (llama.cpp)** from the tray menu anytime if you prefer running local GGUF models from Hugging Face instead of cloud.
+- **Inline Mica overlay:** Auto-detects focused Windows text inputs or opens via `Ctrl+Shift+Space` / `Alt+Shift+R` to proofread, analyze tone, or rewrite (`Polished`, `Friendly`, `Concise`, `Direct`).
+- **Local HTTP API harness:** Exposes `http://127.0.0.1:8585/v1` (`/health`, `/v1/models`, `/v1/chat/completions`, `/v1/rewrite`, `/v1/analyze`).
 
 ## Installation
 
@@ -9,10 +16,10 @@ Runs offline with an inline overlay for proofreading, rewriting, and tone checks
 
 1. Download `ValxAI-win64.zip` from the [Releases](https://github.com/natededforver/Valx-AI/releases/latest) page.
 2. Extract the zip archive to any folder.
-3. Run `Valx AI.exe` (starts in the system tray with the local engine and default model bundled).
+3. Run `Valx AI.exe` — it starts directly in the system tray using the **`Valx - Writing Daemon`** cloud model.
 4. Click inside any text input box to reveal the overlay icon, or press `Ctrl+Shift+Space` / `Alt+Shift+R`.
 
-> Right-click the **Valx AI** tray icon to download additional GGUF models or enable **Settings -> Start with Windows**.
+> Right-click the **Valx AI** tray icon to toggle **Settings → Enable Local Models (llama.cpp)** (for local Hugging Face GGUF models) or **Settings → Start with Windows**.
 
 ### Linux (Coming Soon)
 
